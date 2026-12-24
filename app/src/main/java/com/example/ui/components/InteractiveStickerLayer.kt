@@ -71,12 +71,12 @@ fun InteractiveStickerLayer(
     selectedStickerId: String?,
     activeFrameStyle: FrameOverlayStyle,
     activeTheme: MovieTheme,
-    hideOverlaysTemporarily: Boolean = false,
     onSelectSticker: (String?) -> Unit,
     onTransformSticker: (id: String, dxNorm: Float, dyNorm: Float, zoom: Float, rotDeg: Float) -> Unit,
+    modifier: Modifier = Modifier,
+    hideOverlaysTemporarily: Boolean = false,
     onPinchEmptyCanvas: (Float) -> Unit = {},
-    onTapEmptyCanvas: (Offset) -> Unit = {},
-    modifier: Modifier = Modifier
+    onTapEmptyCanvas: (Offset) -> Unit = {}
 ) {
     val context = LocalContext.current
     val typefaces = remember(context) { CinemaTypefaces.from(context) }

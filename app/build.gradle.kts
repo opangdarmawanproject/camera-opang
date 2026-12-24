@@ -1,4 +1,5 @@
 import com.google.gms.googleservices.GoogleServicesPlugin.MissingGoogleServicesStrategy
+import java.util.Base64
 
 plugins {
   alias(libs.plugins.android.application)
@@ -6,6 +7,17 @@ plugins {
   alias(libs.plugins.google.devtools.ksp)
   alias(libs.plugins.secrets)
   alias(libs.plugins.google.services)
+}
+
+// Automatically reconstruct debug.keystore from debug.keystore.base64 on fresh GitHub/CI clones
+// where debug.keystore is excluded by .gitignore. Does nothing when debug.keystore already exists.
+run {
+  val debugKeystore = rootProject.file("debug.keystore")
+  val debugKeystoreB64 = rootProject.file("debug.keystore.base64")
+  if (!debugKeystore.exists() && debugKeystoreB64.exists()) {
+    val encoded = debugKeystoreB64.readText().replace("\\s+".toRegex(), "")
+    debugKeystore.writeBytes(Base64.getDecoder().decode(encoded))
+  }
 }
 
 android {

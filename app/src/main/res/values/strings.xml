@@ -1,17 +1,13 @@
 <resources>
     <string name="app_name">CineLens</string>
-    <string name="tagline_pro_engine">Native Sensor Engine 2026 • 100% Gratis &amp; Offline</string>
     <string name="permission_camera_title">Akses Kamera Native</string>
-    <string name="permission_camera_desc">CineLens mengakses sensor kamera asli smartphone Anda secara langsung dengan kualitas penuh (JPEG 100%, EXIF utuh) tanpa kompresi dan tanpa internet.</string>
+    <string name="permission_camera_desc" formatted="false">CineLens mengakses sensor kamera asli smartphone Anda secara langsung dengan kualitas penuh (JPEG 100%, EXIF utuh) tanpa kompresi dan tanpa internet.</string>
     <string name="permission_camera_button">Aktifkan Kamera Pro</string>
     <string name="permission_settings_button">Buka Pengaturan Aplikasi</string>
     <string name="permission_import_gallery">Atau Edit Foto Galeri dengan 20 Tema Film</string>
-    <string name="cd_shutter_button">Ambil foto resolusi penuh</string>
     <string name="cd_switch_camera">Ganti kamera depan atau belakang</string>
     <string name="cd_flash_mode">Ubah mode lampu kilat</string>
     <string name="cd_timer_mode">Atur pewaktu otomatis</string>
-    <string name="cd_grid_mode">Ubah panduan komposisi</string>
-    <string name="cd_aspect_ratio">Ubah rasio aspek sensor</string>
     <string name="cd_pro_settings">Pengaturan kualitas native dan hardware</string>
     <string name="cd_open_stickers">Buka katalog 20 tema stiker film dunia</string>
     <string name="cd_open_gallery">Buka galeri foto CineLens</string>
@@ -24,20 +20,15 @@
     <string name="cd_delete_sticker">Hapus stiker terpilih</string>
     <string name="cd_flip_sticker">Balik stiker horizontal</string>
     <string name="cd_duplicate_sticker">Gandakan stiker</string>
-    <string name="cd_reset_sticker">Atur ulang posisi stiker</string>
     <string name="cd_save_studio">Simpan foto resolusi asli</string>
     <string name="cd_compare_original">Tahan untuk bandingkan foto asli</string>
-    <string name="badge_native_quality">ASLI 100%</string>
     <string name="label_themes_vault">20 Tema Film Dunia</string>
     <string name="label_search_themes">Cari tema film atau stiker…</string>
     <string name="label_dual_save">Simpan Ganda (Asli + Stiker)</string>
-    <string name="label_dual_save_desc">Otomatis simpan 1 file asli 100% murni dari sensor dan 1 file dengan stiker sinema.</string>
+    <string name="label_dual_save_desc" formatted="false">Otomatis simpan 1 file asli 100% murni dari sensor dan 1 file dengan stiker sinema.</string>
     <string name="label_sensor_info">Info Hardware Kamera Terdeteksi</string>
     <string name="label_studio_title">Studio Stiker Sinema</string>
     <string name="label_gallery_title">Galeri CineLens</string>
     <string name="label_gallery_empty">Belum ada foto yang diambil</string>
     <string name="label_gallery_empty_sub">Ambil foto langsung dari kamera atau impor foto dari galeri perangkat untuk menambahkan stiker 20 tema film dunia.</string>
-    <string name="msg_saved_original">Foto asli resolusi penuh tersimpan (0% kompresi ulang)</string>
-    <string name="msg_saved_stickered">Foto stiker sinema resolusi penuh tersimpan di DCIM/CineLens</string>
-    <string name="msg_saved_dual">Tersimpan ganda: Foto Asli Murni + Foto Stiker di DCIM/CineLens</string>
 </resources>
