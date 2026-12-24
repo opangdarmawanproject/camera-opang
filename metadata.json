@@ -1,0 +1,6 @@
+{
+  "name": "CineLens",
+  "description": "Kamera pro native tanpa kompresi kualitas dengan 20 tema stiker film dunia, 100% gratis dan offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
